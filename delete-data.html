@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to delete your Proactiview data | Proactiview</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font: 1.125rem/1.6 system-ui, sans-serif; margin: 0 auto; max-width: 68ch; padding: 1rem; overflow-wrap: anywhere; }
+    h1, h2, h3 { line-height: 1.25; }
+    h2 { margin-top: 1.6em; }
+    a { color: #0756ab; text-decoration: underline; text-underline-offset: .15em; }
+    @media (prefers-color-scheme: dark) { a { color: #94caff; } }
+    a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+    li { margin-block: .6em; }
+    footer { border-top: 1px solid; margin-top: 2rem; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>How to delete your Proactiview data</h1>
+    <p>Proactiview has no user account to close. Conversations and settings are stored on your device. You can delete them without contacting the developer.</p>
+    <h2>Delete conversations</h2>
+    <ol>
+      <li>Open History and select the conversation or conversations you want to remove.</li>
+      <li>Choose Delete conversation or Delete selected conversations and confirm. On Windows, press Delete in History. Removing an item from Favourites only removes its favourite status.</li>
+    </ol>
+    <h2>Remove saved API keys</h2>
+    <p>Open Settings, then the model and API key configuration. Check Gemini, OpenAI and any separate Gemini Live Duplex key. If Duplex uses the Gemini settings, turn off sharing temporarily to reach a separately saved key.</p>
+    <ul>
+      <li><strong>Android.</strong> Choose Remove saved key for each key. Android saves changes automatically.</li>
+      <li><strong>iPhone, iPad and Mac.</strong> Choose Delete API key and confirm. Do this before uninstalling because Keychain items can persist.</li>
+      <li><strong>Windows.</strong> Clear the relevant fields and save Settings. To remove all local history and settings, close Proactiview and delete its settings.json file. If you used an older version, also check %LOCALAPPDATA%\Proactiview for an older settings.json file and a History folder. Proactiview may import those files again when it starts.</li>
+    </ul>
+    <p>Removing a saved key does not revoke it. To stop the key working elsewhere, revoke it in <a href="https://aistudio.google.com/apikey">Google AI Studio</a> or <a href="https://platform.openai.com/api-keys">OpenAI Platform</a>.</p>
+    <h2>Delete other local copies</h2>
+    <ul>
+      <li><strong>Android.</strong> In Android Settings, open Apps, Proactiview, Storage and choose Clear storage to remove private app data. Separately delete photos and screenshots from the capture folder.</li>
+      <li><strong>Apple.</strong> Delete captures in Photos on iPhone or iPad, or in Pictures/Proactiview on Mac. Check Recently Deleted or the Trash if you want to remove the copies there. Deleting the app on iPhone or iPad removes its local app data. On Mac, delete conversations and keys before removing the app.</li>
+      <li><strong>Windows.</strong> Delete photos and screenshots from the capture folder you selected, or from Pictures/Proactiview by default.</li>
+    </ul>
+    <p>Delete exported JSON files and any copies in cloud storage or backups separately. If someone received a shared conversation, ask them to delete their copy.</p>
+    <h2>Disconnect glasses in a compatible test build</h2>
+    <p>End the call. In Meta AI, open the settings for your glasses and find App connections. Select Proactiview and disconnect it. The location may vary by version. Disconnecting stops access to the glasses. To remove history and captures, follow the steps above.</p>
+    <h2>Data held by other services</h2>
+    <p>Local deletion does not erase data already sent to a provider. For requests about that data, see <a href="https://policies.google.com/privacy?hl=en">Google's privacy policy</a>, <a href="https://privacy.openai.com/">OpenAI's Privacy Center</a> or <a href="https://www.facebook.com/privacy/policy/">Meta's privacy policy</a>. If you use a managed API project, contact its administrator.</p>
+    <p>To request deletion of correspondence you sent to the developer, contact <a href="mailto:paulinagajoch@gmail.com">Paulina Gajoch</a>. Identify your previous message without including credentials or private recordings.</p>
+  </main>
+  <footer>
+    <a href="https://paoscripts.github.io/">Proactiview</a> ·
+    <a href="mailto:paulinagajoch@gmail.com">paulinagajoch@gmail.com</a>
+  </footer>
+</body>
+</html>

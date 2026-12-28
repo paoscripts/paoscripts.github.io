@@ -1,0 +1,11 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "24746SFK95.pl.proactivelive.app",
+        "paths": ["/meta/return", "/meta/return/*"]
+      }
+    ]
+  }
+}
